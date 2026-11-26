@@ -33,3 +33,6 @@ temp/
 
 blog/translation-summary.md
 
+tmp/
+output/
+blog/artifacts/cv/
